@@ -1,7 +1,7 @@
 # House Price Prediction Pipeline
 
 <p align="center">
-  <img src="pipeline.jpg" alt="House Price Prediction ML Pipeline Architecture" width="850">
+  <img src="pipeline.png" alt="House Price Prediction ML Pipeline Architecture" width="850">
 </p>
 
 A beginner-level regression project that predicts the sale price of homes in Ames, Iowa, using the **Ames Housing** dataset (the canonical Kaggle competition for tabular regression).
