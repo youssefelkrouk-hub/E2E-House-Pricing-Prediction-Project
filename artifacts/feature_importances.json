@@ -1,0 +1,66 @@
+{
+  "model_name": "Gradient Boosting (Tuned)",
+  "top_n": 15,
+  "importances": [
+    {
+      "feature": "TotalSF",
+      "importance": 0.435927
+    },
+    {
+      "feature": "OverallQual",
+      "importance": 0.29473
+    },
+    {
+      "feature": "TotalBathrooms",
+      "importance": 0.026609
+    },
+    {
+      "feature": "2ndFlrSF",
+      "importance": 0.025325
+    },
+    {
+      "feature": "GarageCars",
+      "importance": 0.02436
+    },
+    {
+      "feature": "HouseAge",
+      "importance": 0.021818
+    },
+    {
+      "feature": "BsmtFinSF1",
+      "importance": 0.01772
+    },
+    {
+      "feature": "LotArea",
+      "importance": 0.013981
+    },
+    {
+      "feature": "YearBuilt",
+      "importance": 0.010173
+    },
+    {
+      "feature": "YearRemodAdd",
+      "importance": 0.009238
+    },
+    {
+      "feature": "GrLivArea",
+      "importance": 0.008744
+    },
+    {
+      "feature": "OverallCond",
+      "importance": 0.007781
+    },
+    {
+      "feature": "KitchenAbvGr",
+      "importance": 0.006892
+    },
+    {
+      "feature": "GarageYrBlt",
+      "importance": 0.006702
+    },
+    {
+      "feature": "GarageArea",
+      "importance": 0.006275
+    }
+  ]
+}

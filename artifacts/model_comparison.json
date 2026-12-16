@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-05T01:02:26.725712+00:00",
+    "python_version": "3.12.6",
+    "scikit_learn_version": "1.9.1",
+    "random_state": 42,
+    "test_size": 0.2,
+    "train_samples": 1168,
+    "test_samples": 292,
+    "selection_criterion": "Highest test R² (with lowest test RMSE tie-breaker) among stable models",
+    "best_model": "Gradient Boosting (Tuned)",
+    "best_model_mae": 15933.97,
+    "best_model_rmse": 27074.09,
+    "best_model_r2": 0.904436,
+    "best_model_mape": 0.09482,
+    "tuned_best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "n_estimators": 300
+    },
+    "tuned_cv_r2": 0.884
+  },
+  "models": [
+    {
+      "name": "Gradient Boosting (Tuned)",
+      "mae": 15933.97,
+      "rmse": 27074.09,
+      "r2": 0.904436,
+      "mape": 0.09482,
+      "status": "ok",
+      "scaled": false,
+      "notes": "GridSearchCV (cv=3) params={'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 300}, CV R²=0.8840."
+    },
+    {
+      "name": "Gradient Boosting",
+      "mae": 16203.44,
+      "rmse": 27282.95,
+      "r2": 0.902956,
+      "mape": 0.096485,
+      "status": "ok",
+      "scaled": false,
+      "notes": "Entraîné et évalué sur le jeu de test (random_state=42)."
+    },
+    {
+      "name": "Random Forest",
+      "mae": 17685.6,
+      "rmse": 29727.28,
+      "r2": 0.884788,
+      "mape": 0.106201,
+      "status": "ok",
+      "scaled": false,
+      "notes": "Entraîné et évalué sur le jeu de test (random_state=42)."
+    },
+    {
+      "name": "Ridge",
+      "mae": 19588.49,
+      "rmse": 35807.28,
+      "r2": 0.832841,
+      "mape": 0.119138,
+      "status": "ok",
+      "scaled": true,
+      "notes": "Entraîné et évalué sur le jeu de test (random_state=42)."
+    },
+    {
+      "name": "Decision Tree",
+      "mae": 24805.23,
+      "rmse": 37879.89,
+      "r2": 0.81293,
+      "mape": 0.1453,
+      "status": "ok",
+      "scaled": false,
+      "notes": "Entraîné et évalué sur le jeu de test (random_state=42)."
+    },
+    {
+      "name": "KNN (k=5)",
+      "mae": 24804.02,
+      "rmse": 42989.91,
+      "r2": 0.759054,
+      "mape": 0.153739,
+      "status": "ok",
+      "scaled": true,
+      "notes": "Entraîné et évalué sur le jeu de test (random_state=42)."
+    },
+    {
+      "name": "Lasso",
+      "mae": 22336.17,
+      "rmse": 65478.83,
+      "r2": 0.441031,
+      "mape": 0.132658,
+      "status": "ok",
+      "scaled": true,
+      "notes": "RMSE élevé (outlier d'échelle) dû à la pénalité L1 faible (alpha=0.1) face à la multicolinéarité."
+    },
+    {
+      "name": "Linear Regression",
+      "mae": 23926.89,
+      "rmse": 83123.46,
+      "r2": 0.09919,
+      "mape": 0.14001,
+      "status": "unstable",
+      "scaled": true,
+      "notes": "Instable en raison de la multicolinéarité sur les 255+ colonnes one-hot et variables dérivées."
+    }
+  ]
+}
